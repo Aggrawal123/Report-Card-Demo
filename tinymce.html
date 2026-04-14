@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My TinyMCE Editor</title>
+
+    <!-- TinyMCE CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/tinymce@6/tinymce.min.js"></script>
+
+    <script>
+        tinymce.init({
+            selector: '#editor',
+            height: 500,
+            plugins: 'code',
+            toolbar: 'undo redo | bold italic | alignleft aligncenter alignright | code'
+        });
+    </script>
+</head>
+
+<body>
+
+    <h2>My HTML Editor</h2>
+
+    <textarea id="editor">
+    <div style="width:800px; margin:auto; background:white; padding:20px; border:1px solid #000; line-height:1.4;">
+        <!-- WATERMARK -->
+        <div style="
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    
+    z-index:0;
+    pointer-events:none;
+    width:100%;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+">
+            <img src="logo.png" style="
+        width:70%;
+        max-width:600px;
+        opacity:0.2;
+    ">
+        </div>
+
+
+
+
+        <!-- Header -->
+        <div style="position:relative; text-align:center;">
+
+            <!-- LEFT LOGO -->
+            <img src="logo.png" alt="School Logo" style="
+        position:absolute;
+        left:60px;
+        top:50%;
+        transform:translateY(-50%);
+        height:60px;
+    ">
+
+            <!-- SCHOOL NAME -->
+            <h2 style="margin:0;">St. Xavier's High School</h2>
+
+            <p style="margin:3px 0; font-size:13px;">
+                Co-ed English Medium School, CBSE Pattern<br>
+                Gandhi Chhak, Municipality Road, Choudwar - 754025
+            </p>
+
+        </div>
+
+        <hr style="margin:10px 0;">
+
+        <!-- Student Info -->
+        <style>
+            .label {
+                width: 140px;
+                padding-right: 5px;
+            }
+
+            .field {
+                border-bottom: 1px solid #000;
+                width: 250px;
+                text-align: center;
+            }
+
+            .small-field {
+                border-bottom: 1px solid #000;
+                width: 150px;
+                text-align: center;
+            }
+
+            td {
+                padding: 8px 5px;
+                font-size: 14px;
+            }
+        </style>
+
+        <table style="width:100%; border-collapse:collapse;">
+            <tr>
+                <td class="label">Name:</td>
+                <td class="field">MANAV MOHAKUL</td>
+
+                <td class="label" style="text-align:right;">Adm No:</td>
+                <td class="small-field">74</td>
+            </tr>
+
+            <tr>
+                <td class="label">Class & Section:</td>
+                <td class="small-field">V A</td>
+
+                <td class="label" style="text-align:right;">D.O.B:</td>
+                <td class="small-field">05-06-2014</td>
+            </tr>
+
+            <tr>
+                <td class="label">Father's Name:</td>
+                <td class="field">BISWAJIT MOHAKUL</td>
+
+                <td class="label" style="text-align:right;">Mother's Name:</td>
+                <td class="field">PURNIMA MOHAKUL</td>
+            </tr>
+        </table>
+        <br>
+
+        <!-- Title -->
+        <h3 style="text-align:center; margin:10px 0;">ACADEMIC PERFORMANCE REPORT (MID TERM 2024-25)</h3>
+
+        <!-- Academic Table -->
+        <table border="1" style="width:100%; border-collapse:collapse; font-size:13px;">
+            <tr style="background:#eee;">
+                <th style="padding:6px;">Subject</th>
+                <th>P.A</th>
+                <th>M.A</th>
+                <th>Portfolio</th>
+                <th>SEA</th>
+                <th>I.A</th>
+                <th>M.Term</th>
+                <th style="text-align:center;">Total</th>
+            </tr>
+
+            <tr>
+                <td style="padding:6px;">ENGLISH</td>
+                <td style="text-align:right;">2</td>
+                <td style="text-align:right;">4</td>
+                <td style="text-align:right;">4</td>
+                <td style="text-align:right;">4</td>
+                <td style="text-align:right;">14</td>
+                <td style="text-align:right;">7.5</td>
+                <td style="text-align:center;">21.5</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">HINDI</td>
+                <td style="text-align:left;">AB</td>
+                <td style="text-align:right;">5</td>
+                <td style="text-align:right;">5</td>
+                <td style="text-align:right;">5</td>
+                <td style="text-align:right;">15</td>
+                <td style="text-align:right;">8</td>
+                <td style="text-align:center;">23</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">MATH</td>
+                <td style="text-align:center;">3.5</td>
+                <td style="text-align:center;">5</td>
+                <td style="text-align:center;">5</td>
+                <td style="text-align:center;">5</td>
+                <td style="text-align:center;">18.5</td>
+                <td style="text-align:center;">18.5</td>
+                <td style="text-align:center;">37</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">ODIA</td>
+                <td style="text-align:right;">3.75</td>
+                <td style="text-align:right;">5</td>
+                <td style="text-align:right;">5</td>
+                <td style="text-align:right;">4</td>
+                <td style="text-align:right;">17.75</td>
+                <td style="text-align:right;">10</td>
+                <td style="text-align:center;">27.75</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">SCIENCE</td>
+                <td style="text-align:right;">3</td>
+                <td style="text-align:right;">3</td>
+                <td style="text-align:right;">4</td>
+                <td style="text-align:right;">4</td>
+                <td style="text-align:right;">14</td>
+                <td style="text-align:right;">17.5</td>
+                <td style="text-align:center;">31.5</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">SST</td>
+                <td style="text-align:right;">3.5</td>
+                <td style="text-align:right;">5</td>
+                <td style="text-align:right;">5</td>
+                <td style="text-align:right;">5</td>
+                <td style="text-align:right;">18.5</td>
+                <td style="text-align:right;">13.5</td>
+                <td style="text-align:center;">32</td>
+            </tr>
+
+            <tr>
+                <td colspan="6" style="text-align:right; padding:6px;"><b>GRAND TOTAL</b></td>
+                <td colspan="2" style="text-align:center;"><b>172.75</b></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <!-- Additional Subjects -->
+        <table border="1" style="width:100%; border-collapse:collapse; font-size:13px;">
+            <colgroup>
+                <col style="width:75%;">
+                <col style="width:25%;">
+            </colgroup>
+            <tr style="background:#eee;">
+                <th style="padding:6px;">Additional Subjects</th>
+                <th>Grade</th>
+            </tr>
+            <tr>
+                <td style="padding:6px;">COMPUTER</td>
+                <td style="text-align:center;">B</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">GK</td>
+                <td style="text-align:center;">E</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">VED</td>
+                <td style="text-align:center;">D</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">DRAWING</td>
+                <td style="text-align:center;">A</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <!-- Co-Scholastic -->
+        <table border="1" style="width:100%; border-collapse:collapse; font-size:13px;">
+            <colgroup>
+                <col style="width:75%;">
+                <col style="width:25%;">
+            </colgroup>
+            <tr style="background:#eee;">
+                <th style="padding:6px;">Co-Scholastic Activities</th>
+                <th>Grade</th>
+            </tr>
+            <tr>
+                <td style="padding:6px;">Punctuality</td>
+                <td style="text-align:center;">A</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">Discipline</td>
+                <td style="text-align:center;">A</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">Responsibility</td>
+                <td style="text-align:center;">A</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">Honesty</td>
+                <td style="text-align:center;">A</td>
+            </tr>
+        </table>
+
+        <br>
+        <table border="1" style="width:100%; border-collapse:collapse; font-size:13px;">
+            <colgroup>
+                <col style="width:75%;">
+                <col style="width:25%;">
+            </colgroup>
+            <tr style="background:#eee;">
+                <td style="padding:6px;">Intellectual Skills</th>
+                <td style="text-align:center;">A</th>
+            </tr>
+            <tr>
+                <td style="padding:6px;">Social Skills</td>
+                <td style="text-align:center;">A</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">Emotional Skills</td>
+                <td style="text-align:center;">A</td>
+            </tr>
+            <tr>
+                <td style="padding:6px;">Physical Skills</td>
+                <td style="text-align:center;">A</td>
+            </tr>
+
+        </table>
+        <br>
+        <table border="1" style="width:100%; border-collapse:collapse; font-size:13px;">
+            <colgroup>
+                <col style="width:75%;">
+                <col style="width:25%;">
+            </colgroup>
+            <tr style="background:#eee;">
+                <td style="padding:6px;">Physical Fitness</th>
+                <td style="text-align:center;">A</th>
+            </tr>
+            <tr>
+                <td style="padding:6px;">Sports/Games</td>
+                <td style="text-align:center;">A</td>
+            </tr>
+        </table>
+        <br>
+
+        <!-- Attendance -->
+        <table border="1" style="width:100%; border-collapse:collapse; font-size:14px;">
+            <tr>
+                <td style="padding:6px;"><b>Attendance</b></td>
+                <td style="padding:6px;">Total Working Days: <b>104</b></td>
+                <td style="padding:6px;">Present: <b>88</b></td>
+                <td style="padding:6px;">Percentage: <b>84.62%</b></td>
+            </tr>
+        </table>
+        <br>
+
+        <!-- Remark -->
+        <table border="1" style="width:100%; border-collapse:collapse; font-size:14px;">
+            <tr>
+                <td style="padding:6px; width:30%;"><b>Teacher's Remark</b></td>
+                <td style="padding:6px;">WORK HARD</td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <!-- Signatures -->
+        <table style="width:100%; text-align:center; font-size:13px;">
+            <tr>
+                <td>Class Teacher Sign</td>
+                <td>Exam Incharge Sign</td>
+                <td>Parent Sign</td>
+                <td>Coordinator</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <!-- Print Styling -->
+    <style>
+        @media print {
+            body {
+                background: white;
+            }
+
+            div {
+                border: none !important;
+                box-shadow: none !important;
+            }
+
+            @page {
+                size: A4;
+                margin: 10mm;
+            }
+        }
+    </style>
+
+</textarea>
+
+</body>
+
+</html>
